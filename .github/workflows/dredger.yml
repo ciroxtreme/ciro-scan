@@ -1,8 +1,8 @@
 name: Fast AI Token Dredger
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"  # Otomatis sedot tiap 2 jam sekali
+  # schedule:
+  #   - cron: "*/15 * * * *"  # Dinonaktifkan sesuai instruksi Tuan Ciro
   workflow_dispatch:
 
 jobs:
